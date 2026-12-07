@@ -24,7 +24,7 @@
 #   （需 git ≥ 2.31；--diff-merges=remerge 需 git ≥ 2.36，舊版 git log 失敗即落入「掃描器異常」而擋下）。
 # ★exit code 分流：掃描器 2＝機密命中；其餘非零＝掃描器本身異常（含 127 缺執行檔）。
 
-BETTERLEAKS_VER="1.10.0"
+BETTERLEAKS_VER="1.10.1"
 # 執行檔用帶版本號的檔名：同機其他專案可能共用 betterleaks 本名、釘別的版本，以檔名區隔、互不影響。
 BETTERLEAKS_BIN="betterleaks-${BETTERLEAKS_VER}"
 SCAN_MIN_RULES=100
